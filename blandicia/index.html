@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Blandícia Store — Moda Feminina em Serra Sede, ES</title>
+<meta name="claude:search" content="Loja virtual e catálogo da Blandícia Store, moda feminina em Serra Sede, Espírito Santo. Esqueça as regras! Se você gosta, USE! Visual preto e pink/magenta com efeito parallax, categorias, produtos em destaque e pedidos pelo WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0b0b10;--bg2:#15141c;--tx:#f8f5f7;--mut:#b4a9b3;--card:#16151e;--line:#2c2734;--g:linear-gradient(135deg,#ff2d78,#d81b60 60%,#9c1458);--pink:#ff2d78;--yel:#ff2d78;--red:#9c1458;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+:root[data-theme="light"]{--bg:#faf7f2;--bg2:#f0ebe3;--tx:#15141a;--mut:#6a6672;--card:#fff;--line:#e3dccf}
+:root[data-theme="dark"]{--bg:#0b0b0f;--bg2:#14141b;--tx:#f6f3ee;--mut:#a9a6b3;--card:#17171f;--line:#2a2a36}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;line-height:1.5}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:800;line-height:1.05}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 5vw;padding-top:calc(14px + env(safe-area-inset-top,0px));backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.18em;font-size:.8rem}
+.logo svg{width:34px;height:34px}
+nav .links{display:flex;gap:22px;font-size:.85rem}
+nav .links a:hover{color:#ff2d6f}
+@media(max-width:700px){nav .links a:not(.cta){display:none}}
+.cta{background:var(--g);color:#fff;padding:10px 20px;border-radius:99px;font-weight:600;font-size:.85rem;box-shadow:0 8px 24px #ff2d6f44;transition:transform .2s}
+.cta:hover{transform:translateY(-2px) scale(1.04)}
+/* hero */
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 40%,#2a0f2e,#0b0b0f 70%)}
+.layer{position:absolute;will-change:transform}
+.blob{border-radius:50%;filter:blur(70px);opacity:.55}
+.b1{width:46vw;height:46vw;left:-10vw;top:-8vw;background:#ff9a00}
+.b2{width:40vw;height:40vw;right:-8vw;top:10vh;background:#c026d3}
+.b3{width:34vw;height:34vw;left:30vw;bottom:-14vw;background:#ff2d6f}
+.oct{width:min(38vw,380px);aspect-ratio:1;opacity:.12;right:6vw;bottom:10vh}
+.oct2{width:min(22vw,220px);aspect-ratio:1;opacity:.1;left:6vw;top:22vh}
+.hero-in{position:relative;z-index:3;padding:0 6vw;color:#f6f3ee}
+.tag{display:inline-block;border:1px solid #ffffff44;padding:6px 16px;border-radius:99px;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;margin-bottom:22px;backdrop-filter:blur(6px)}
+.hero h1{font-size:clamp(3rem,10vw,8rem);letter-spacing:-.02em}
+.hero p{max-width:540px;margin:22px auto 32px;color:#d8d4e0;font-size:1.05rem}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.ghost{border:1px solid #ffffff66;padding:10px 22px;border-radius:99px;font-weight:600;font-size:.85rem;color:#f6f3ee}
+.scroll{position:absolute;bottom:22px;left:50%;z-index:3;font-size:.7rem;letter-spacing:.3em;color:#ffffffaa;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+/* marquee */
+.mq{background:var(--g);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:700;letter-spacing:.2em;font-size:.85rem;transform:rotate(-1.2deg);margin:-14px -2vw 0;position:relative;z-index:5}
+.mq div{display:inline-block;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:110px 5vw 40px;position:relative}
+.sh{text-align:center;margin-bottom:50px}
+.sh small{letter-spacing:.3em;text-transform:uppercase;color:#ff2d6f;font-size:.75rem;font-weight:600}
+.sh h2{font-size:clamp(2.2rem,6vw,4rem);margin-top:10px}
+.sh p{color:var(--mut);margin-top:12px}
+/* categorias */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;max-width:1200px;margin:auto}
+.cat{position:relative;height:210px;border-radius:22px;overflow:hidden;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;transition:transform .35s,box-shadow .35s;isolation:isolate}
+.cat::before{content:"";position:absolute;inset:0;background:var(--c);z-index:-2;transition:transform .5s}
+.cat::after{content:attr(data-e);position:absolute;right:-6px;top:-6px;font-size:6rem;opacity:.25;z-index:-1;transition:transform .5s}
+.cat:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 22px 40px #0006}
+.cat:hover::before{transform:scale(1.15)}
+.cat:hover::after{transform:scale(1.2) rotate(10deg)}
+.cat b{font-family:"Playfair Display",Georgia,serif;font-size:1.4rem;line-height:1.1}
+.cat span{font-size:.75rem;opacity:.85;letter-spacing:.1em}
+/* parallax band */
+.band{position:relative;height:70vh;min-height:420px;overflow:hidden;display:grid;place-items:center;text-align:center;margin-top:90px;color:#fff;background:#120815}
+.band .layer{inset:-20% 0}
+.band .bg{background:repeating-linear-gradient(115deg,#ff2d6f22 0 40px,#ff9a0022 40px 80px,#c026d322 80px 120px),radial-gradient(circle at 30% 30%,#ff2d6f,transparent 55%),radial-gradient(circle at 80% 70%,#c026d3,transparent 55%)}
+.band h2{position:relative;z-index:2;font-size:clamp(2.4rem,7vw,5.5rem);padding:0 6vw}
+.band p{position:relative;z-index:2;margin-top:14px;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem}
+.stats{position:relative;z-index:2;display:flex;gap:34px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stats div{font-size:.8rem;color:#ffffffcc}.stats strong{display:block;font-size:2rem;font-family:"Playfair Display",Georgia,serif;color:#fff}
+/* produtos */
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);padding:9px 20px;border-radius:99px;cursor:pointer;font:600 .82rem inherit;font-family:inherit;transition:.2s}
+.chip.on,.chip:hover{background:var(--g);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;max-width:1200px;margin:auto}
+.p{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.p:hover{transform:translateY(-8px);box-shadow:0 24px 44px #0005}
+.ph{height:200px;display:grid;place-items:center;font-size:4.2rem;background:var(--c);position:relative;overflow:hidden}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 35%,#ffffff55 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}
+.p:hover .ph::after{transform:translateX(120%)}
+.pb{padding:16px 18px 20px}
+.pb small{color:var(--mut);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.pb h3{font-size:1.2rem;margin:4px 0 10px}
+.pr{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pr strong{font-size:1.25rem}.pr em{font-style:normal;font-size:.7rem;color:var(--mut);display:block}
+.buy{background:#25d366;color:#fff;border-radius:99px;padding:9px 14px;font-size:.78rem;font-weight:700;white-space:nowrap}
+.buy:hover{filter:brightness(1.1)}
+.note{text-align:center;color:var(--mut);margin-top:30px;font-size:.9rem}
+/* crediario */
+.cred{max-width:1100px;margin:90px auto 0;border-radius:32px;background:var(--yel);color:#c40000;padding:56px 6vw;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;position:relative;overflow:hidden}
+.cred::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#ff1f1f18;right:-80px;top:-100px}
+.cred h2{font-size:clamp(2rem,5vw,3.6rem)}
+.cred h2 span{background:var(--red);color:#fff;padding:0 14px;border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+.cred p{margin-top:14px;font-weight:600}
+.big{font-family:"Playfair Display",Georgia,serif;font-size:clamp(6rem,16vw,11rem);font-weight:900;line-height:.9;text-align:center;position:relative}
+.big small{display:block;font:700 1rem "Poppins",system-ui,sans-serif;letter-spacing:.2em}
+.cred .cta{background:var(--red);display:inline-block;margin-top:22px}
+@media(max-width:760px){.cred{grid-template-columns:1fr;text-align:center}}
+/* local */
+.loc{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px}
+.box h3{font-size:1.7rem;margin-bottom:14px}
+.box p{color:var(--mut);margin-bottom:8px}
+.box .cta{display:inline-block;margin-top:14px}
+.map{background:linear-gradient(135deg,#1f2a44,#2b1b3d);color:#fff;display:grid;place-items:center;text-align:center;min-height:260px;position:relative;overflow:hidden}
+.map::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff0d 0 1px,transparent 1px 38px),repeating-linear-gradient(90deg,#ffffff0d 0 1px,transparent 1px 38px)}
+.pin{font-size:3.5rem;animation:bob2 1.6s infinite;position:relative}
+@keyframes bob2{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.loc{grid-template-columns:1fr}}
+footer{margin-top:100px;padding:50px 5vw 90px;text-align:center;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+footer .logo{justify-content:center;color:var(--tx);margin-bottom:12px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px #25d36677;animation:pulse 2s infinite}
+.wa svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #25d36688}100%{box-shadow:0 0 0 22px #25d36600}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.ph{height:auto;aspect-ratio:3/4;background:var(--bg2)}.ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}.p:hover .ph img{transform:scale(1.08)}
+.cat>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:-3;transition:transform .6s}.cat:hover>img{transform:scale(1.1)}.cat::before{opacity:.5}.cat b,.cat span{text-shadow:0 2px 10px #0008}
+.hc{width:min(22vw,260px);z-index:2;opacity:.95}.hc img{width:100%;border-radius:20px;box-shadow:0 30px 60px #0009;border:4px solid #fff}
+.hc1{left:7vw;top:24vh}.hc1 img{transform:rotate(-7deg)}.hc2{right:8vw;bottom:16vh}.hc2 img{transform:rotate(6deg)}
+@media(max-width:760px){.hc{width:30vw;opacity:.4}.hc1{left:-4vw}.hc2{right:-4vw}}
+.look{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1000px;margin:auto;height:92vh;min-height:520px;overflow:hidden;border-radius:26px;padding:0 0}
+.lc{display:flex;flex-direction:column;gap:14px;will-change:transform}.lc:nth-child(2){margin-top:-30%}
+.lc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:18px}
+/* tema Blandicia Store: preto e pink/magenta */
+.logo img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #ff2d78;box-shadow:0 0 12px #ff2d7855}
+.hero{background:radial-gradient(circle at 50% 40%,#2a0b1e,#0b0b10 75%)}
+.blob{opacity:.55}.b1{background:#ff2d78}.b2{background:#c026d3}.b3{background:#9c1458}
+.oct polygon,.oct2 polygon{stroke:#ff2d78}
+.hero-in{color:#f8f5f7}.hero p{color:#dfd5de}.tag{border-color:#ff2d7866;background:#16151e99;color:#ff85b3}
+.ghost{border-color:#ff2d7888;color:#f8f5f7}.scroll{color:#b4a9b3}
+.sh small{color:#ff2d78}nav .links a:hover{color:#ff2d78}.cta{box-shadow:0 8px 24px #ff2d7855}
+.cat::before{background:linear-gradient(135deg,#2a1020,#16151e)!important;opacity:1}
+.cat:not(:has(>img)){color:#f8f5f7}
+.cat:has(>img)::before{background:linear-gradient(180deg,#0000 35%,#1a0814d8)!important}
+.cat::after{opacity:.18}
+.p:hover,.cat:hover{box-shadow:0 22px 40px #ff2d782a}
+.band{background:#140a12;color:#f8f5f7}
+.band .bg{background:repeating-linear-gradient(115deg,#ff2d7818 0 40px,#c026d318 40px 80px,#fff0 80px 120px),radial-gradient(circle at 30% 30%,#ff2d7844,transparent 55%),radial-gradient(circle at 80% 70%,#c026d344,transparent 55%)}
+.stats div{color:#dfd5de}.stats strong{color:#fff}
+.cred{background:linear-gradient(135deg,#ff2d78,#b31253);color:#fff}.cred::before{background:#ffffff18}.cred h2 span{background:#0b0b10;color:#ff85b3}.cred .cta{background:#0b0b10;color:#fff;box-shadow:0 8px 24px #0006}
+.map{background:linear-gradient(135deg,#1e1222,#120b16);color:#f8f5f7}.map::before{background:repeating-linear-gradient(0deg,#ff2d781a 0 1px,transparent 1px 38px),repeating-linear-gradient(90deg,#ff2d781a 0 1px,transparent 1px 38px)}.map p{color:#dfd5de!important}
+.ph{background:#16151e}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#topo" class="logo"><img src="assets/logo.jpg" alt="Blandícia Store"><span>BLANDÍCIA</span></a>
+  <div class="links"><a href="#categorias">Categorias</a><a href="#produtos">Produtos</a><a href="#crediario">Condições</a><a href="#local">Loja</a><a class="cta" href="https://wa.me/5527997089852" target="_blank" rel="noopener">WhatsApp</a></div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="layer blob b1" data-s=".15"></div>
+  <div class="layer blob b2" data-s=".25"></div>
+  <div class="layer blob b3" data-s=".1"></div>
+  <svg class="layer oct" data-s="-.2" viewBox="0 0 100 100"><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="none" stroke="#fff" stroke-width="3"/><polygon points="34,14 66,14 86,34 86,66 66,86 34,86 14,66 14,34" fill="none" stroke="#fff" stroke-width="3"/></svg>
+  <svg class="layer oct2" data-s=".35" viewBox="0 0 100 100"><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="none" stroke="#ff9a00" stroke-width="4"/></svg>
+  <div class="hero-in" data-s="-.12">
+    <span class="tag">Moda Feminina · Serra Sede, ES</span>
+    <h1>Esqueça as regras!<br><span class="grad">Se você gosta, USE!</span></h1>
+    <p>Looks incríveis da Blandícia Store para você se sentir poderosa em qualquer ocasião. Peças selecionadas com atendimento pelo WhatsApp.</p>
+    <div class="btns"><a class="cta" href="#produtos">Ver catálogo</a><a class="ghost" href="https://wa.me/5527997089852" target="_blank" rel="noopener">Chamar no Zap</a></div>
+  </div>
+  <div class="layer hc hc1" data-s="-.2"><img data-img="d8" alt=""></div><div class="layer hc hc2" data-s=".12"><img data-img="d2" alt=""></div>
+  <div class="scroll">ROLE ↓</div>
+</header>
+
+<div class="mq"><div>✦ VESTIDOS ✦ CONJUNTOS ✦ MACACÕES ✦ BLUSAS ✦ SAIAS ✦ SHORTS ✦ CALÇAS ✦ BLANDÍCIA STORE ✦ SERRA SEDE ✦ VESTIDOS ✦ CONJUNTOS ✦ MACACÕES ✦ BLUSAS ✦ SAIAS ✦ SHORTS ✦ CALÇAS ✦ BLANDÍCIA STORE ✦ SERRA SEDE </div></div>
+
+<section id="lookbook"><div class="sh rv"><small>Lookbook</small><h2>Vestidos que <span class="grad">brilham</span></h2><p>Estampas, cores e cortes para todas as ocasiões.</p></div><div class="look"><div class="lc" data-s="-0.07"><img data-img="d1" alt="Vestido"><img data-img="d2" alt="Vestido"><img data-img="d3" alt="Vestido"></div><div class="lc" data-s="0.09"><img data-img="d5" alt="Vestido"><img data-img="d4" alt="Vestido"><img data-img="d8" alt="Vestido"></div><div class="lc" data-s="-0.04"><img data-img="d7" alt="Vestido"><img data-img="d6" alt="Vestido"><img data-img="d9" alt="Vestido"></div></div></section>
+<section id="categorias">
+  <div class="sh rv"><small>Escolha seu estilo</small><h2>Todas as <span class="grad">categorias</span></h2><p>Do casual ao sofisticado, tem de tudo na Blandícia Store.</p></div>
+  <div class="cats" id="cats"></div>
+</section>
+
+<div class="band">
+  <div class="layer bg" data-s=".3"></div>
+  <div><h2 class="rv">Vista-se de<br>atitude.</h2><p>Esqueça as regras! Se você gosta, USE!</p>
+  <div class="stats"><div><strong>10,1 mil+</strong>seguidores</div><div><strong>1.537+</strong>looks postados</div><div><strong>Serra Sede</strong>Espírito Santo</div></div></div>
+</div>
+
+<section id="produtos">
+  <div class="sh rv"><small>Em destaque</small><h2>Achados da <span class="grad">semana</span></h2></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Quer ver mais? Chame no WhatsApp e receba fotos de toda a coleção.</p>
+</section>
+
+<div class="cred rv" id="crediario">
+  <div><h2>Compre fácil pelo <span>WhatsApp</span> e garanta seu look</h2><p>Atendimento personalizado de Seg. à Sex. (9h às 18h) e Sáb. (9h às 14h).</p><a class="cta" href="https://wa.me/5527997089852?text=Ol%C3%A1!%20Vim%20pelo%20cat%C3%A1logo%20da%20Bland%C3%ADcia%20Store" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <div class="big">USE!<small>SEM REGRAS</small></div>
+</div>
+
+<section id="local">
+  <div class="sh rv"><small>Venha nos visitar</small><h2>Nossa <span class="grad">loja</span></h2></div>
+  <div class="loc">
+    <div class="box rv"><h3>Blandícia Store</h3><p>📍 Serra Sede, Espírito Santo</p><p>⏰ Seg. à Sex: 9 às 18h / Sáb: 9 às 14h</p><p>📱 (27) 99708-9852</p><p>📸 @blandicia_store</p>
+      <a class="cta" href="https://maps.google.com/?q=Serra+Sede,ES" target="_blank" rel="noopener">Como chegar</a> <a class="cta" style="background:#25d366;box-shadow:none" href="https://wa.me/5527997089852" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="box map rv"><div><div class="pin">📍</div><h3>Serra Sede - ES</h3><p style="color:#ffffffcc">Blandícia - Moda Feminina</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo"><img src="assets/logo.jpg" alt="Blandícia Store"><span>BLANDÍCIA STORE</span></div>
+  Moda Feminina · Serra Sede, Espírito Santo<br>Siga <a href="https://www.instagram.com/blandicia_store/" target="_blank" rel="noopener" class="grad">@blandicia_store</a>
+</footer>
+
+<a class="wa" href="https://wa.me/5527997089852" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600c-.2.200-.3.300-.1.600.6 1 1.400 1.800 2.400 2.300.3.200.5.100.7-.1l.7-.9c.2-.3.400-.2.600-.1l1.800.9c.3.100.5.200.5.300.1.200.1.800-.2 1.400z"/></svg></a>
+
+<script>
+var IMG={
+  "d1":"assets/p02.jpg","d2":"assets/p09.jpg","d3":"assets/p10.jpg",
+  "d4":"assets/p12.jpg","d5":"assets/p18.jpg","d6":"assets/p20.jpg",
+  "d7":"assets/p22.jpg","d8":"assets/p26.jpg","d9":"assets/p30.jpg",
+  "p01":"assets/p01.jpg","p02":"assets/p02.jpg","p03":"assets/p03.jpg","p04":"assets/p04.jpg","p05":"assets/p05.jpg",
+  "p06":"assets/p06.jpg","p07":"assets/p07.jpg","p08":"assets/p08.jpg","p09":"assets/p09.jpg","p10":"assets/p10.jpg",
+  "p11":"assets/p11.jpg","p12":"assets/p12.jpg","p13":"assets/p13.jpg","p14":"assets/p14.jpg","p15":"assets/p15.jpg",
+  "p16":"assets/p16.jpg","p17":"assets/p17.jpg","p18":"assets/p18.jpg","p19":"assets/p19.jpg","p20":"assets/p20.jpg",
+  "p21":"assets/p21.jpg","p22":"assets/p22.jpg","p23":"assets/p23.jpg","p24":"assets/p24.jpg","p25":"assets/p25.jpg",
+  "p26":"assets/p26.jpg","p27":"assets/p27.jpg","p28":"assets/p28.jpg","p29":"assets/p29.jpg","p30":"assets/p30.jpg",
+  "p31":"assets/p31.jpg","p32":"assets/p32.jpg","p33":"assets/p33.jpg","p34":"assets/p34.jpg","p35":"assets/p35.jpg",
+  "p36":"assets/p36.jpg","p37":"assets/p37.jpg","p38":"assets/p38.jpg","p39":"assets/p39.jpg","p40":"assets/p40.jpg",
+  "p41":"assets/p41.jpg","p42":"assets/p42.jpg","p43":"assets/p43.jpg","p44":"assets/p44.jpg","p45":"assets/p45.jpg",
+  "p48":"assets/p48.jpg","p49":"assets/p49.jpg","p50":"assets/p50.jpg"
+};
+
+var cats=[
+  ["Vestidos","Longos, midis e curtos","👗","p09","linear-gradient(135deg,#ff2d78,#9c1458)"],
+  ["Conjuntos","Blusas, saias e calças","✨","p08","linear-gradient(135deg,#c026d3,#6b21a8)"],
+  ["Macacões","Elegância em peça única","💃","p04","linear-gradient(135deg,#ec4899,#be185d)"],
+  ["Blusas & Tops","Leves, modernas e estilosas","👚","p11","linear-gradient(135deg,#f43f5e,#9f1239)"],
+  ["Calças & Shorts","Alfaiataria e casual","👖","p05","linear-gradient(135deg,#db2777,#831843)"]
+];
+
+var prods=[
+  ["Conjunto Blusa + Saia Fenda Frontal","Conjuntos",99.99,"p08","#231720"],
+  ["Vestido Lenço Lateral","Vestidos",149.99,"p09","#231720"],
+  ["Blusa Elise Babados","Blusas & Tops",49.99,"p11","#231720"],
+  ["Macacão Pantalona Preto c/ Lenço","Macacões",0,"p01","#1a141c"],
+  ["Vestido Longo Floral Azul Claro","Vestidos",0,"p02","#1a141c"],
+  ["Vestido Curto Amarelo / Marsala","Vestidos",0,"p03","#1a141c"],
+  ["Macacão Alcinha Amarelo Manteiga","Macacões",0,"p04","#1a141c"],
+  ["Calça Pantalona Poá + Body","Calças & Shorts",0,"p05","#1a141c"],
+  ["Vitrine Vermelha Vestido & Conjunto","Vestidos",0,"p06","#1a141c"],
+  ["Conjunto Frente Única + Short","Conjuntos",0,"p07","#1a141c"],
+  ["Vestido Longo Estampa Tie-Dye","Vestidos",0,"p10","#1a141c"],
+  ["Vestido Longo Pink Alcinha","Vestidos",0,"p12","#1a141c"],
+  ["Vitrine Riviera Listrado Laranja","Conjuntos",0,"p13","#1a141c"],
+  ["Saia Botões Verde + Regata","Calças & Shorts",0,"p14","#1a141c"],
+  ["Camisa Pink Bordada + Alfaiataria","Blusas & Tops",0,"p15","#1a141c"],
+  ["Conjunto Colete + Pantalona Azul","Conjuntos",0,"p16","#1a141c"],
+  ["T-Shirt Mojito + Short Caramelo","Conjuntos",0,"p17","#1a141c"],
+  ["Conjunto Saia Longa Terracota","Conjuntos",0,"p18","#1a141c"],
+  ["Vestido Midi Gola Polo","Vestidos",0,"p19","#1a141c"],
+  ["Vestido Longo Floral Turquesa","Vestidos",0,"p20","#1a141c"],
+  ["Macacão Pantalona Azul Bordado","Macacões",0,"p21","#1a141c"],
+  ["Vestido Longo Turquesa Floral","Vestidos",0,"p22","#1a141c"],
+  ["Conjunto Bustier + Pantalona Azul","Conjuntos",0,"p23","#1a141c"],
+  ["Vestido Longo Verde Menta","Vestidos",0,"p24","#1a141c"],
+  ["Vestido Longo P&B Floral","Vestidos",0,"p25","#1a141c"],
+  ["Vestido Longo Mostarda Floral","Vestidos",0,"p26","#1a141c"],
+  ["Calça Pantalona Estampada + Body","Calças & Shorts",0,"p27","#1a141c"],
+  ["Vestido Longo Amarelo Floral","Vestidos",0,"p28","#1a141c"],
+  ["Conjunto Jaqueta + Saia Jeans Preto","Conjuntos",0,"p29","#1a141c"],
+  ["Vestido Longo Bege Floral Vermelho","Vestidos",0,"p30","#1a141c"],
+  ["Blusa Frente Única Branca Renda","Blusas & Tops",0,"p31","#1a141c"],
+  ["Camisa Brasil 10 Azul","Blusas & Tops",0,"p32","#1a141c"],
+  ["Vestido Longo Marsala Floral","Vestidos",0,"p33","#1a141c"],
+  ["T-Shirt Brasil Amarela","Blusas & Tops",0,"p34","#1a141c"],
+  ["Blusa Tomara que Caia Amarela","Blusas & Tops",0,"p35","#1a141c"],
+  ["Calça Listrada + Blusa Ombro Só","Calças & Shorts",0,"p36","#1a141c"],
+  ["Vestido Longo Listrado Bege","Vestidos",0,"p37","#1a141c"],
+  ["Vitrine Junina Xadrez","Vestidos",0,"p38","#1a141c"],
+  ["Vestido Longo Marsala / Coral","Vestidos",0,"p39","#1a141c"],
+  ["Vestido Longo Preto Babados","Vestidos",0,"p40","#1a141c"],
+  ["Vestido Curto Floral Manga Bufante","Vestidos",0,"p41","#1a141c"],
+  ["Vestido Curto Vermelho Alcinha","Vestidos",0,"p42","#1a141c"],
+  ["Macacão Pantalona Verde Oliva Floral","Macacões",0,"p43","#1a141c"],
+  ["Vestido Longo Floral Terroso","Vestidos",0,"p44","#1a141c"],
+  ["Vestido Longo Ombro a Ombro Vinho","Vestidos",0,"p45","#1a141c"],
+  ["Vestido Longo Marsala Alcinha","Vestidos",0,"p48","#1a141c"],
+  ["Conjunto Bustier + Pantalona Vinho","Conjuntos",0,"p49","#1a141c"],
+  ["Dress Longo Flora Azul","Vestidos",0,"p50","#1a141c"]
+];
+
+document.getElementById("cats").innerHTML=cats.map(function(c){
+  return '<a href="#produtos" class="cat rv in" data-cat="'+c[0]+'" data-e="'+c[2]+'" style="--c:'+c[4]+'"><img loading="lazy" src="'+IMG[c[3]]+'" alt="'+c[0]+'"><b>'+c[0]+'</b><span>'+c[1]+'</span></a>';
+}).join("");
+
+document.querySelectorAll("[data-img]").forEach(function(el){
+  var k=el.getAttribute("data-img");
+  if(IMG[k])el.src=IMG[k];
+});
+
+var cur="Todos",fl=["Todos"];prods.forEach(function(p){if(fl.indexOf(p[1])<0)fl.push(p[1])});
+function fmt(v){return "R$ "+v.toFixed(2).replace(".",",")}
+function draw(){
+  document.getElementById("chips").innerHTML=fl.map(function(f){return '<button class="chip'+(f===cur?' on':'')+'" data-f="'+f+'">'+f+'</button>'}).join("");
+  var base=location.href.split("#")[0];
+  document.getElementById("grid").innerHTML=prods.filter(function(p){return cur==="Todos"||p[1]===cur}).map(function(p){
+    var pid="prod-"+p[3];
+    var link=base+"#"+pid;
+    var valor=p[2]?fmt(p[2]):"Consulte";
+    var msg="Olá! Tenho interesse neste produto da Blandícia Store:\n*Produto:* "+p[0]+"\n*Categoria:* "+p[1]+"\n*Valor:* "+valor+"\n*Link:* "+link;
+    var m=encodeURIComponent(msg);
+    return '<article id="'+pid+'" style="scroll-margin-top:90px" class="p rv in"><div class="ph" style="--c:'+p[4]+'"><img loading="lazy" src="'+IMG[p[3]]+'" alt="'+p[0]+'"></div><div class="pb"><small>'+p[1]+'</small><h3>'+p[0]+'</h3><div class="pr"><div><strong>'+valor+'</strong><em>Blandícia Store</em></div><a class="buy" target="_blank" rel="noopener" href="https://wa.me/5527997089852?text='+m+'">Comprar</a></div></div></article>';
+  }).join("");
+}
+draw();
+
+document.getElementById("chips").addEventListener("click",function(e){
+  var b=e.target.closest(".chip");if(!b)return;cur=b.getAttribute("data-f");draw();
+});
+document.getElementById("cats").addEventListener("click",function(e){
+  var c=e.target.closest(".cat");if(!c)return;cur=c.getAttribute("data-cat");draw();
+});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+
+var ticking=false;
+window.addEventListener("scroll",function(){
+  if(ticking)return;ticking=true;
+  requestAnimationFrame(function(){
+    var y=window.scrollY;
+    document.querySelectorAll("[data-s]").forEach(function(el){
+      var s=parseFloat(el.getAttribute("data-s"));
+      el.style.transform="translate3d(0,"+(y*s*0.25)+"px,0)";
+    });
+    ticking=false;
+  });
+},{passive:true});
+</script>
+</body>
+</html>
